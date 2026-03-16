@@ -1,0 +1,2 @@
+*/2 * * * * /home/$USER/praktikum-modul-1-b06/task-3/automation.sh
+*/60 */2 * * * /home/$USER/praktikum-modul-1-b06/task-3/archive.sh
